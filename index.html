@@ -35,53 +35,47 @@
         <img class="hero-slide" src="assets/images/start_fig4.JPG" alt="Экспедиционные исследования 4" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1s ease-in-out;">
         <img class="hero-slide" src="assets/images/start_fig5.JPG" alt="Экспедиционные исследования 5" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1s ease-in-out;">
       </div>
-
     </div>
   </div>
 </section>
-  </div>
-</section>
-  </div>
-</section>
-  <script>
+
+<script>
   const slides = document.querySelectorAll('.hero-slide');
   let currentSlide = 0;
   setInterval(() => {
-    <section style="width: 100%; max-width: none; padding: 40px; box-sizing: border-box;">
+    slides[currentSlide].style.opacity = 0;
     currentSlide = (currentSlide + 1) % slides.length;
     slides[currentSlide].style.opacity = 1;
   }, 4000);
 </script>
+
 <section style="max-width: 1400px; margin: 0 auto; padding: 40px; box-sizing: border-box;">
   <h2>Задачи проекта</h2>
   <div class="cards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;">
     <div class="card"><span class="tag">Моделирование гидродинамики</span>
       <h3>Ретроспективный анализ гидродинамических условий Азовского моря и механизмы изменения гидрометеорологического режима в азовоморском регионе</h3>
-      <p>Реанализ температуры, солёности, течений, уровня и ледовых характеристик Азовского моря
-         за 1980–2022 гг. с помощью комплекса моделей WRF и INMOM</p>
+      <p>Реанализ температуры, солёности, течений, уровня и ледовых характеристик Азовского моря за 1980–2022 гг. с помощью комплекса моделей WRF и INMOM</p>
       <a class="more" href="modeling.html">Подробнее →</a></div>
     <div class="card"><span class="tag">Ледовые процессы</span>
       <h3>Оценка воздействия ледяного покрова на рельеф береговой зоны Азовского моря</h3>
-      <p>Анализ защитной функции морского льда, Районирование прибрежной зоны Азовского моря 
-        по интенсивности воздействия льда на берега</p>
+      <p>Анализ защитной функции морского льда, Районирование прибрежной зоны Азовского моря по интенсивности воздействия льда на берега</p>
       <a class="more" href="ice.html">Подробнее →</a></div>
-  <div class="card"><span class="tag">Береговая зона</span>
+    <div class="card"><span class="tag">Береговая зона</span>
       <h3>Пространственно-временной анализ скорости абразии берегов Азовского моря</h3>
-      <p>Оценка скоростей абразии и районирование береговой зоны Азовского моря по темпам
-         разрушения берегов</p>
+      <p>Оценка скоростей абразии и районирование береговой зоны Азовского моря по темпам разрушения берегов</p>
       <a class="more" href="dynamics.html">Подробнее →</a></div>
-        <div class="card"><span class="tag">Полевые работы</span>
+    <div class="card"><span class="tag">Полевые работы</span>
       <h3>Экспедиционные исследования побережья Азовского моря</h3>
-      <p>Весенне-летние и зимние экспедиции на берега Азовского моря: наблюдения за береговой зоной,
-         отбор проб, съёмка профилей</p>
+      <p>Весенне-летние и зимние экспедиции на берега Азовского моря: наблюдения за береговой зоной, отбор проб, съёмка профилей</p>
       <a class="more" href="expeditions.html">Подробнее →</a></div>
-  
-    
- <footer class="site" style="display: block; width: 100vw; max-width: none; margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw); margin-bottom: 0; box-sizing: border-box;">
-  <div class="container" style="display: block; width: 100%; max-width: none; padding: 25px 40px; box-sizing: border-box;">
+  </div>
+</section>
+
+<footer class="site" style="display: block; width: 100%; margin: 0; box-sizing: border-box;">
+  <div class="container" style="max-width: 1400px; margin: 0 auto; padding: 25px 40px; box-sizing: border-box;">
     <p>Проект «Роль опасных гидрометеорологических явлений в развитии процессов абразии берегов Азовского моря» (<a href="https://rscf.ru" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">РНФ № 24-17-20015</a>)</p>
     <p>Яицкая Н.А., Магаева А.А., Мисиров С.А., Коршенко Е.А., Панасенкова И.И., Кулыгин В.В., Валов Г.В. · <a href="mailto:samir.misirov@yandex.ru">samir.misirov@yandex.ru</a> · 2026</p>
-    </div>
+  </div>
 </footer>
 </body>
 </html>
