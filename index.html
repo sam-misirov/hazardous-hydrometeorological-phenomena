@@ -8,17 +8,17 @@
 </head>
 <body>
 <header class="site">
-      <div class="container" style="display: flex; flex-direction: column; align-items: center; gap: 10px;">
-    <div class="brand" style="display: block; white-space: nowrap; font-size: clamp(5px, 1.15vw, 13px);">При поддержке Российского научного фонда (РНФ) и Кубанского научного фонда в рамках проекта № 24-17-20015 (<a href="https://rscf.ru/project/24-17-20015/" target="_blank" rel="noopener noreferrer" style="display: inline; color: inherit; text-decoration: underline; padding: 0; margin: 0;">https://rscf.ru/project/24-17-20015/</a>).</div>
-    <nav class="main"><ul><a href="index.html" class="active">Главная</a><a href="about.html" class="">О проекте</a><a href="team.html" class="">Коллектив</a><a href="publications.html" class="">Публикации</a><a href="acknowledgments.html" class="">Благодарности</a><a href="contacts.html" class="">Контакты</a></ul></nav>
+        <div class="container" style="max-width: 1400px; margin: 0 auto; padding: 15px 40px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px;">
+    <div class="brand" style="display: block; white-space: nowrap; font-size: clamp(5px, 1.15vw, 13px);">При поддержке Российского научного фонда (РНФ) и Кубанского научного фонда в рамках проекта № 24-17-20015 (<a href="https://rscf.ru" target="_blank" rel="noopener noreferrer" style="display: inline; color: inherit; text-decoration: underline; padding: 0; margin: 0;">https://rscf.ru</a>).</div>
+    <nav class="main" style="margin-left: 0; padding-left: 0;"><ul style="padding-left: 0; margin-left: 0;"><a href="index.html" class="active">Главная</a><a href="about.html" class="">О проекте</a><a href="team.html" class="">Коллектив</a><a href="publications.html" class="">Публикации</a><a href="acknowledgments.html" class="">Благодарности</a><a href="contacts.html" class="">Контакты</a></ul></nav>
   </div>
 </header>
-<section class="hero" style="padding: 0;">
-  <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 40px;">
-    <div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 40px; min-height: 380px;">
+<section class="hero" style="padding: 0; width: 100%; overflow: hidden;">
+  <div style="width: 100%; padding-left: max(40px, calc((100vw - 1400px) / 2 + 40px)); box-sizing: border-box;">
+    <div style="display: flex; flex-wrap: wrap; align-items: stretch; justify-content: space-between; gap: 30px; min-height: 420px;">
 
-      <!-- 1. Сначала блок с заголовком и кнопками (теперь он слева) -->
-      <div style="flex: 2 1 420px; display: flex; flex-direction: column; justify-content: center; padding: 40px 0;">
+      <!-- 1. Блок с заголовком и кнопками слева -->
+      <div style="flex: 1 1 480px; max-width: 680px; display: flex; flex-direction: column; justify-content: center; padding: 50px 0;">
         <h1>Роль опасных гидрометеорологических явлений в развитии процессов абразии берегов Азовского моря</h1>
         <p>Проект посвящён комплексной оценке воздействия опасных штормовых, нагонных и ледовых явлений и их рельефообразующей роли в динамике береговой зоны Азовского моря с использованием численного моделирования, спутникового мониторинга и экспедиционных наблюдений</p>
         <div class="actions">
@@ -27,10 +27,10 @@
         </div>
       </div>
 
-      <!-- 2. Теперь блок с фото справа во всю высоту, левый край плавно растворяется -->
-      <div style="flex: 1 1 340px; max-width: 480px; min-height: 300px; position: relative; overflow: hidden; -webkit-mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%); mask-image: linear-gradient(to left, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);">
-      <img class="hero-slide" src="assets/images/start_fig1.JPG" alt="Экспедиционные исследования 1" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 1; transition: opacity 1s ease-in-out;">
-      <img class="hero-slide" src="assets/images/start_fig2.JPG" alt="Экспедиционные исследования 2" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1s ease-in-out;">
+      <!-- 2. Блок с фото справа во всю высоту до самого края экрана -->
+      <div style="flex: 1 1 450px; min-height: 340px; position: relative; overflow: hidden; -webkit-mask-image: linear-gradient(to left, rgba(0,0,0,1) 55%, rgba(0,0,0,0) 100%); mask-image: linear-gradient(to left, rgba(0,0,0,1) 55%, rgba(0,0,0,0) 100%);">
+        <img class="hero-slide" src="assets/images/start_fig1.JPG" alt="Экспедиционные исследования 1" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 1; transition: opacity 1s ease-in-out;">
+        <img class="hero-slide" src="assets/images/start_fig2.JPG" alt="Экспедиционные исследования 2" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1s ease-in-out;">
       </div>
 
     </div>
@@ -45,9 +45,9 @@
     slides[currentSlide].style.opacity = 1;
   }, 4000);
 </script>
-<section>
+<section style="max-width: 1400px; margin: 0 auto; padding: 40px; box-sizing: border-box;">
   <h2>Задачи проекта</h2>
-  <div class="cards">
+  <div class="cards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;">
     <div class="card"><span class="tag">Моделирование гидродинамики</span>
       <h3>Ретроспективный анализ гидродинамических условий Азовского моря и механизмы изменения гидрометеорологического режима в азовоморском регионе</h3>
       <p>Реанализ температуры, солёности, течений, уровня и ледовых характеристик Азовского моря
