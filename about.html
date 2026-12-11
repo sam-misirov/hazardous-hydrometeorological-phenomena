@@ -44,13 +44,21 @@ INMOM. Расчет скоростей течений, температуры и
 <h3>Район работ</h3>
 <p>Береговая зона Азовского моря — от Таганрогского залива до Керченского пролива,
 включая северное, восточное и южное побережья.</p>
-  <figure><a href="assets/images/about_fig1.jpg" target="_blank" rel="noopener noreferrer" title="Нажмите, чтобы открыть карту в полном размере"><img src="assets/images/about_fig1.jpg" alt="Карта района работ" style="max-width: 450px; width: 100%; height: auto; border-radius: 8px; cursor: zoom-in;"></a><figcaption>Карта района работ (нажмите на изображение для увеличения)</figcaption></figure>
-<div class="note">Все материалы размещаются по мере готовности. Тексты и иллюстрации разделов
-заполняются по результатам исследований.</div>
+    <figure>
+    <img src="assets/images/about_fig1.jpg" alt="Карта района работ" onclick="document.getElementById('mapModal').style.display='flex'" style="max-width: 450px; width: 100%; height: auto; border-radius: 8px; cursor: zoom-in;">
+    <figcaption>Карта района работ (нажмите на изображение для увеличения)</figcaption>
+  </figure>
+
+  <!-- Всплывающее окно для просмотра карты поверх страницы -->
+  <div id="mapModal" onclick="this.style.display='none'" style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 9999; align-items: center; justify-content: center; padding: 20px; cursor: zoom-out;">
+    <img src="assets/images/about_fig1.jpg" alt="Карта района работ в полном размере" style="max-width: 95vw; max-height: 95vh; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+  </div>
+
+  <div class="note">Все материалы размещаются по мере готовности. Тексты и иллюстрации разделов заполняются по результатам исследований.</div>
 </section></div>
 <footer class="site">
   <div class="container">
-   <p>Проект «Роль опасных гидрометеорологических явлений в развитии процессов абразии берегов Азовского моря» (<a href="https://rscf.ru/project/24-17-20015/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">РНФ № 24-17-20015, КНФ № 24-17-20015</a>)</p>
+    <p style="white-space: nowrap; font-size: clamp(9px, 1.1vw, 15px);">Проект «Роль опасных гидрометеорологических явлений в развитии процессов абразии берегов Азовского моря» (<a href="https://rscf.ru/project/24-17-20015/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">РНФ № 24-17-20015, КНФ № 24-17-20015</a>)</p>
     <p>Яицкая Н.А., Магаева А.А., Мисиров С.А., Коршенко Е.А., Панасенкова И.И., Кулыгин В.В., Валов Г.В. · <a href="mailto:samir.misirov@yandex.ru">samir.misirov@yandex.ru</a> · 2026</p>
   </div>
 </footer>
