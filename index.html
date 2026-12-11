@@ -13,26 +13,28 @@
     <nav class="main"><ul><a href="index.html" class="active">Главная</a><a href="about.html" class="">О проекте</a><a href="team.html" class="">Коллектив</a><a href="publications.html" class="">Публикации</a><a href="acknowledgments.html" class="">Благодарности</a><a href="contacts.html" class="">Контакты</a></ul></nav>
   </div>
 </header>
-<section class="hero" style="padding-top: 0; padding-bottom: 0;">
-<div class="container" style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 30px; min-height: 360px;">
-  
-  <!-- Блок с фото слева во всю высоту с плавным растворением правого края -->
-  <div style="flex: 1 1 340px; max-width: 480px; min-height: 280px; position: relative; overflow: hidden; -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%); mask-image: linear-gradient(to right, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);">
-    <img class="hero-slide" src="assets/images/startpage_fig1.JPG" alt="Экспедиционные исследования 1" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 1; transition: opacity 1s ease-in-out;">
-    <img class="hero-slide" src="assets/images/sartspage_fig2.JPG" alt="Экспедиционные исследования 2" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1s ease-in-out;">
-  </div>
+<section class="hero" style="padding: 0;">
+  <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 20px;">
+    <div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 40px; min-height: 380px;">
 
-  <!-- Ваш блок с заголовком и кнопками справа -->
-  <div style="flex: 2 1 400px; display: flex; flex-direction: column; justify-content: center; padding: 30px 0;">
-    <h1>Роль опасных гидрометеорологических явлений в развитии процессов абразии берегов Азовского моря</h1>
-    <p>Проект посвящён комплексной оценке воздействия опасных штормовых, нагонных и ледовых явлений и их рельефообразующей роли в динамике береговой зоны Азовского моря с использованием численного моделирования, спутникового мониторинга и экспедиционных наблюдений</p>
-    <div class="actions">
-      <a href="about.html" class="btn primary">О проекте</a>
-      <a href="expeditions.html" class="btn secondary">Экспедиционные исследования</a>
+      <!-- Блок с фото слева во всю высоту -->
+      <div style="flex: 1 1 340px; max-width: 480px; min-height: 300px; position: relative; overflow: hidden; -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%); mask-image: linear-gradient(to right, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);">
+        <img class="hero-slide" src="images/startpage_fig1.JPG" alt="Экспедиционные исследования 1" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 1; transition: opacity 1s ease-in-out;">
+        <img class="hero-slide" src="images/sartspage_fig2.JPG" alt="Экспедиционные исследования 2" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1s ease-in-out;">
+      </div>
+
+      <!-- Блок с заголовком и кнопками справа -->
+      <div style="flex: 2 1 420px; display: flex; flex-direction: column; justify-content: center; padding: 40px 0;">
+        <h1>Роль опасных гидрометеорологических явлений в развитии процессов абразии берегов Азовского моря</h1>
+        <p>Проект посвящён комплексной оценке воздействия опасных штормовых, нагонных и ледовых явлений и их рельефообразующей роли в динамике береговой зоны Азовского моря с использованием численного моделирования, спутникового мониторинга и экспедиционных наблюдений</p>
+        <div class="actions">
+          <a href="about.html" class="btn primary">О проекте</a>
+          <a href="expeditions.html" class="btn" style="background: rgba(255,255,255,0.15); color: #fff;">Экспедиционные исследования</a>
+        </div>
+      </div>
+
     </div>
   </div>
-
-</div>
 </section>
 <script>
   const slides = document.querySelectorAll('.hero-slide');
