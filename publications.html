@@ -5,40 +5,78 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Публикации — Проект «Абразия берегов Азовского моря»</title>
 <link rel="stylesheet" href="assets/style.css">
+<style>
+  .page-title { margin: 40px 0 8px; font-size: 32px; line-height: 1.2; }
+  .page-sub { color: #5a6b7a; margin: 0 0 28px; max-width: 760px; }
+  .table-wrap { overflow-x: auto; background: #ffffff; border: 1px solid #dde5ec; border-radius: 14px; box-shadow: 0 4px 16px rgba(20, 50, 80, 0.06); margin-bottom: 36px; }
+  table { width: 100%; border-collapse: collapse; min-width: 640px; }
+  th { background: #eef4f9; text-align: left; padding: 12px 16px; font-size: 14px; color: #33506a; border-bottom: 1px solid #dde5ec; white-space: nowrap; }
+  td { padding: 12px 16px; border-bottom: 1px solid #eef2f6; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.year { white-space: nowrap; color: #5a6b7a; }
+  .section-h { font-size: 22px; margin: 34px 0 14px; }
+  .muted { color: #7a8a98; }
+</style>
 </head>
 <body>
-<header class="site">
-  <div class="container">
-    <a class="brand" href="index.html">Абразия берегов <span>Азовского моря</span></a>
-    <nav class="main"><ul><a href="index.html" class="">Главная</a><a href="about.html" class="">О проекте</a><a href="team.html" class="">Коллектив</a><a href="publications.html" class="active">Публикации</a><a href="acknowledgments.html" class="">Благодарности</a><a href="contacts.html" class="">Контакты</a></ul></nav>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="support-line">
+    При поддержке Российского научного фонда и Кубанского научного фонда в рамках проекта
+    № 24-17-20015 (<a href="https://rscf.ru" target="_blank" rel="noopener">rscf.ru</a>)
   </div>
+  <nav class="site-nav">
+    <a href="index.html">Главная</a>
+    <a href="about.html">О проекте</a>
+    <a href="team.html">Коллектив</a>
+    <a href="publications.html" class="active" aria-current="page">Публикации</a>
+    <a href="acknowledgments.html">Благодарности</a>
+    <a href="contacts.html">Контакты</a>
+  </nav>
 </header>
 
+<main class="container">
+  <h1 class="page-title">Публикации</h1>
+  <p class="page-sub">Раздел в наполнении — здесь появятся статьи и доклады по проекту.</p>
 
-<div class="container"><section>
-<h2>Публикации</h2>
-<h3>Статьи по проекту</h3>
-<table class="data">
-<tr><th>Год</th><th>Название</th><th>Издание</th><th>Файл</th></tr>
-<tr><td>2026</td><td>[Название статьи 1]</td><td>[Журнал, том, страницы]</td>
-    <td><a href="assets/files/pub-2026-1.pdf" download>PDF</a></td></tr>
-<tr><td>2025</td><td>[Название статьи 2]</td><td>[Журнал, том, страницы]</td>
-    <td><a href="assets/files/pub-2025-1.pdf" download>PDF</a></td></tr>
-</table>
-<h3>Доклады на конференциях</h3>
-<table class="data">
-<tr><th>Год</th><th>Конференция</th><th>Доклад</th></tr>
-<tr><td>2025</td><td>[Название конференции]</td><td>[Название доклада]</td></tr>
-</table>
-<div class="note">Файлы PDF кладите в папку <code>assets/files/</code> и заменяйте ссылки на реальные
-имена файлов. Публикации, защищённые лицензией издательства, выкладывайте только там,
-где это разрешено условиями издания.</div>
-</section></div>
-<footer class="site">
-  <div class="container">
-    <p>Проект «Роль опасных гидрометеорологических явлений в развитии процессов абразии берегов Азовского моря»</p>
-    <p>И. О. Фамилия · <a href="mailto:your.email@example.com">your.email@example.com</a> · 2026</p>
+  <h2 class="section-h">Статьи по проекту</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Год</th><th>Название</th><th>Издание</th><th>Файл</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="year">2026</td><td>[Название статьи 1]</td><td>[Журнал, том, страницы]</td><td class="muted">PDF</td></tr>
+        <tr><td class="year">2025</td><td>[Название статьи 2]</td><td>[Журнал, том, страницы]</td><td class="muted">PDF</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="section-h">Доклады на конференциях</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Год</th><th>Конференция</th><th>Доклад</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="year">2025</td><td>[Название конференции]</td><td>[Название доклада]</td></tr>
+      </tbody>
+    </table>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-project">
+    Проект «Роль опасных гидрометеорологических явлений в развитии процессов абразии берегов Азовского моря»
+    (РНФ № 24-17-20015, КНФ № 24-17-20015)
+  </div>
+  <div class="footer-authors">
+    Яицкая Н.А., Магаева А.А., Мисиров С.А., Коршенко Е.А., Панасенкова И.И., Кулыгин В.В., Валов Г.В. ·
+    <a href="mailto:samir.misirov@yandex.ru">samir.misirov@yandex.ru</a> · 2026
   </div>
 </footer>
+
 </body>
 </html>
